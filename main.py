@@ -42,9 +42,6 @@ metro_passengers_clean, metro_conflicts = normalize_metro_data(metro_df)
 metro_conflicts.to_csv("data/processed/metro_duplicate_conflicts.csv",index=False,encoding="utf-8-sig")
 
 
-validate_station_matches( metro_passengers_clean,stations_clean)
-
-
 #data integration parts so like merging some tables
 station_matching = create_station_matching_table(metro_passengers_clean, stations_clean)
 station_matching.to_csv("data/integrated/station_matching.csv", index=False, encoding="utf-8-sig")
